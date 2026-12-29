@@ -1,0 +1,4 @@
+# Reglas del proyecto
+
+Todas las reglas de arquitectura, seguridad multi-tenant, hora de corte, auditoría, UI y pruebas viven en [AGENTS.md](./AGENTS.md).
+Para auditorías de cierre de hito, consultar [.agents/agents/auditor.md](./.agents/agents/auditor.md).

@@ -1,0 +1,19 @@
+{
+  "name": "Bolitero — Cuaderno de Banca",
+  "short_name": "Bolitero",
+  "description": "Plataforma SaaS B2B de registro y control operativo de jugadas y sorteos sin custodia de fondos.",
+  "start_url": "/login",
+  "display": "standalone",
+  "background_color": "#F6F4EF",
+  "theme_color": "#0F5132",
+  "orientation": "portrait-primary",
+  "lang": "es",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
